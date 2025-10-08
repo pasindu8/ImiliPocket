@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme Colors -->
+    <color name="dark_background">#1A1A1A</color>
+    <color name="dark_surface">#2A2A2A</color>
+    <color name="dark_card">#252525</color>
+    
+    <!-- Cyan/Turquoise Accent -->
+    <color name="cyan_primary">#5DD5D5</color>
+    <color name="cyan_light">#7DE5E5</color>
+    <color name="cyan_dark">#3DB5B5</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_tertiary">#808080</color>
+    
+    <!-- Status Colors -->
+    <color name="success_green">#4CAF50</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="error_red">#F44336</color>
+    
+    <!-- Legacy Colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green_500">#FF4CAF50</color>
+    <color name="red_500">#FFF44336</color>
+    <color name="orange_500">#FFFF9800</color>
+
+    <!-- Chart Colors -->
+    <color name="chart_color_1">#5DD5D5</color>
+    <color name="chart_color_2">#7DE5E5</color>
+    <color name="chart_color_3">#3DB5B5</color>
+    <color name="chart_color_4">#4CAF50</color>
+    <color name="chart_color_5">#FF9800</color>
+
+    <color name="colorPrimary">#FF6B35</color>
+    <color name="colorAccent">#FF8C61</color>
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="onBackground">#1A1A1A</color>
+    <color name="onSurface">#1A1A1A</color>
+    
+    <!-- Light Theme Alternative -->
+    <color name="light_background">#F5F5F5</color>
+    <color name="light_surface">#FFFFFF</color>
+    <color name="light_card">#FFFFFF</color>
+    
+    <!-- Onboarding Button -->
+    <color name="button_orange">#FF6B42</color>
+</resources>
